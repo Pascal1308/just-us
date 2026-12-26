@@ -1,0 +1,14 @@
+{
+  "name": "Just Us",
+  "short_name": "Just Us",
+  "description": "Unsere gemeinsamen Erinnerungen auf der Weltkarte",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f2fb",
+  "theme_color": "#f7f2fb",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
